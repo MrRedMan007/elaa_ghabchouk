@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>For You ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background music (don't autoplay; we'll start on user interaction) -->
+  <audio id="bgMusic" src="bg-music.mp3" loop></audio>
+
+  <!-- Floating petals (full-screen) -->
+  <div id="petals"></div>
+
+  <!-- Scene 1 -->
+  <section class="scene" id="scene1">
+    <div class="image-frame">
+      <img src="eyes.jpg" alt="Her Eyes" />
+    </div>
+    <h1 class="typewriter" id="typewriter"></h1>
+    <button class="btn" id="continueBtn">Continue ❤️</button>
+  </section>
+
+  <!-- Scene 2 -->
+  <section class="scene hidden" id="scene2">
+    <h1 class="title">A Letter From My Heart</h1>
+
+    <!-- Envelope sound -->
+    <audio id="envelopeSound" src="envelope-open.mp3"></audio>
+
+    <!-- 3D envelope -->
+    <div class="envelope-3d" id="envelope3d" role="button" tabindex="0" aria-label="Open envelope">
+      <div class="envelope-back"></div>
+      <div class="envelope-paper">
+        <p>Click to open…</p>
+      </div>
+      <div class="envelope-flap"></div>
+    </div>
+
+    <!-- Love letter (hidden until opened) -->
+    <div class="love-letter" id="loveLetter" aria-live="polite">
+      <p>
+        My love,<br/><br/>
+        Every moment I spend thinking of you brings light to my world.
+        Your eyes… they hold galaxies that I never get tired of exploring.<br/><br/>
+        You are my peace, my smile, my warmth… and my favorite forever. ❤️
+      </p>
+    </div>
+
+    <button class="btn" id="nextBtn">Next Scene 💫</button>
+  </section>
+
+  <!-- Scene 3 -->
+  <section class="scene hidden" id="scene3">
+    <h1 class="final-text">
+      If love had a face… it would look exactly like you. ❤️<br/><br/>
+      Thank you for existing.
+    </h1>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
